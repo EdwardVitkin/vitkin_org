@@ -3,183 +3,288 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pulsomix | Non-Destructive Molecular Sampling</title>
-    <meta name="description" content="Pulsomix offers the Precision Bio-Sampler (PBS) for non-destructive, high-integrity molecular sampling in oncology research and biobanking.">
+    <title>Pulsomix | Molecular Sampling of Living Tissue, on Earth and in Space</title>
+    <meta name="description" content="Pulsomix is developing e-biopsy: molecular sampling of living tissue with short electric pulses, for research labs on Earth and for life-science work in space.">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Space+Mono&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script>
-    <style>
-        /* Extra inline icons since kit is placeholder */
-        .icon-box { display: inline-block; width: 40px; height: 40px; background: var(--primary); mask-size: contain; mask-repeat: no-repeat; }
-    </style>
 </head>
 <body>
 
     <header>
         <div class="container">
             <nav>
-                <a href="#" class="logo">PULSOMIX</a>
+                <a href="#home" class="logo">PULSOMIX</a>
                 <div class="nav-links">
-                    <a href="#capabilities">Capabilities</a>
-                    <a href="#problem">The Challenge</a>
-                    <a href="#technology">Technology</a>
-                    <a href="#products">Products</a>
-                    <a href="#contact" class="cta-button" style="padding: 0.5rem 1rem;">Contact</a>
+                    <a href="#home" data-tab="home">Home</a>
+                    <a href="#technology" data-tab="technology">Technology</a>
+                    <a href="#earth" data-tab="earth">On Earth</a>
+                    <a href="#space" data-tab="space">In Space</a>
+                    <a href="#contact" data-tab="contact">Contact Us</a>
                 </div>
             </nav>
         </div>
     </header>
 
+    <main>
+    <div class="tab-panel" id="home" role="tabpanel">
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <span class="hero-tagline">Revolutionizing Life Science Tools</span>
-                <h1>Non-Destructive Molecular Sampling</h1>
-                <p>Capturing the molecular dynamics of life. Pulsomix enables high-integrity EBiopsy for oncology research, biobanking, and drug discovery without destroying the source.</p>
-                <div class="hero-btns" style="margin-top: 2rem;">
-                    <a href="#capabilities" class="cta-button">Core Capabilities</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="capabilities" class="container">
-        <h2 class="section-title">Core Capabilities</h2>
-        <div class="grid">
-            <div class="card">
-                <i class="fas fa-clock"></i>
-                <h3>Longitudinal Sampling</h3>
-                <p><strong>Time-series analysis:</strong> Collect multiple samples from the exact same spot at different time points. Monitor tumor evolution and treatment response in real-time within the same model.</p>
-            </div>
-            <div class="card">
-                <i class="fas fa-th"></i>
-                <h3>Spatial Mapping</h3>
-                <p><strong>Area-wide analysis:</strong> Collect a high density of samples from the same area simultaneously. Map molecular heterogeneity across the tissue interface with unprecedented precision.</p>
-            </div>
-            <div class="card">
-                <i class="fas fa-dna"></i>
-                <h3>High-Integrity Omics</h3>
-                <p><strong>Quality first:</strong> Achieve RIN scores &ge; 8.0. Extract pure RNA, proteins, and metabolites suitable for advanced NGS and Mass Spec analysis without mechanical degradation.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="problem" class="container">
-        <h2 class="section-title">The "Snapshot" Problem</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>Blind Spots in Research</h3>
-                <p>Current oncology research relies on destructive biopsies. Researchers get a single "snapshot" at the time of sacrifice, missing the critical dynamics of drug resistance.</p>
-            </div>
-            <div class="card">
-                <h3>Quality vs. Viability</h3>
-                <p>Mechanical biopsies often destroy the sample or provide low yield. Researchers are forced to choose between high-quality data and keeping the model alive.</p>
-            </div>
-            <div class="card">
-                <h3>The Cost of Inefficiency</h3>
-                <p>Longitudinal studies require massive cohorts because models are sacrificed at each point. This leads to high costs and biological "noise".</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="technology" style="background-color: var(--bg-alt);">
-        <div class="container">
-            <div class="tech-highlight">
-                <div class="tech-image">
-                    <img src="hero.png" alt="Pulsomix Technology">
-                </div>
-                <div class="tech-info">
-                    <span class="hero-tagline">PBS Platform</span>
-                    <h2>Reversible Electroporation</h2>
-                    <p>The Pulsomix Precision Bio-Sampler (PBS) leverages proprietary mild-pulse protocols to create transient pores in cell membranes. This allows internal molecules (RNA, proteins, lipids) to be extracted while maintaining cell viability and tissue structure.</p>
-                    <div class="tech-stats">
-                        <div class="stat-item">
-                            <h4>&ge; 8.0</h4>
-                            <p>RNA Integrity Number (RIN) Score</p>
-                        </div>
-                        <div class="stat-item">
-                            <h4>100%</h4>
-                            <p>Non-Destructive for Longitudinal Studies</p>
-                        </div>
+                <span class="hero-tagline">E-biopsy &middot; First on Earth, then in Space &middot; <em>Per aspera ad astra</em></span>
+                <h1>Non-Destructive Molecular Sampling of Living Tissue</h1>
+                <p>Pulsomix is developing e-biopsy devices that enable non-destructive collection of molecules from tissue. The same living sample can be measured again and again, creating its spatial and longitudinal molecular profile of unmatched quality. We don't limit ourselves to applications on Earth: we are building toward life-science work in Space!</p>
+                <div class="hero-contact">
+                    <p>We are speaking with research labs, space life-science partners and investors. Tell us what you are working on.</p>
+                    <div class="hero-contact-row">
+                        <a href="#contact" class="cta-button">Contact Us</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+    </div>
 
-    <section id="products" class="container">
-        <h2 class="section-title">The PBS Ecosystem</h2>
-        <div class="grid">
-            <div class="card">
-                <span class="hero-tagline">Hardware</span>
-                <h3>Pulse Generator</h3>
-                <p>The "brain" of the system. A reusable capital equipment featuring real-time impedance monitoring and adaptive waveform control for reproducible sampling across diverse tissue types.</p>
-            </div>
-            <div class="card">
-                <span class="hero-tagline">Consumables</span>
-                <h3>Micro-Electrode Arrays</h3>
-                <p>Single-use, high-precision arrays designed for minimal invasiveness. Features integrated micro-fluidic collection for immediate stabilization of sensitive molecular profiles.</p>
-            </div>
-            <div class="card">
-                <span class="hero-tagline">Software</span>
-                <h3>AI-Driven Omics Analysis</h3>
-                <p>Proprietary algorithms that translate raw molecular yields into actionable biological signatures, optimized for NGS and Mass Spec pipelines.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="applications" class="container">
-        <h2 class="section-title">Applications</h2>
-        <div class="grid" style="grid-template-columns: repeat(2, 1fr);">
-            <div style="background: var(--bg-alt); padding: 2rem; border-radius: 12px; border: 1px solid var(--border);">
-                <h3>Oncology R&D</h3>
-                <p>Monitor tumor response to therapy in real-time. Track the emergence of resistance markers in the same PDX model or organoid over weeks.</p>
-            </div>
-            <div style="background: var(--bg-alt); padding: 2rem; border-radius: 12px; border: 1px solid var(--border);">
-                <h3>Advanced Biobanking</h3>
-                <p>Standardized QC for tissue repositories. "Taste" the molecular profile of a sample before cryopreservation without compromising its integrity for future clinical use.</p>
-            </div>
-        </div>
-    </section>
-
-     <section id="contact" style="text-align: center; background: linear-gradient(var(--bg-main), var(--bg-alt)); border-top: 1px solid var(--border);">
+    <div class="tab-panel" id="technology" role="tabpanel">
+    <section class="tech2">
         <div class="container">
-            <h2>Partner With Us</h2>
-            <p style="margin-bottom: 2rem;">We are currently collaborating with leading pharma companies and academic sites.</p>
-            <a href="mailto:office@pulsomix.bio" class="cta-button">Inquire About Beta Access</a>
+            
+
+            <div class="tech2-top">
+                <div class="tech2-intro">
+                    <h2>Many points in time.<br>Many points in space.</h2>
+                    <p>E-biopsy collects molecules from living tissue without removing it, so the same sample can be profiled again and again, across a grid and over time.</p>
+                    <svg class="ip-stamp" viewBox="0 0 160 160" role="img" aria-label="IP protected">
+                <defs><path id="stampArc" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+                <circle cx="80" cy="80" r="74" fill="none" stroke="currentColor" stroke-width="4"/>
+                <circle cx="80" cy="80" r="44" fill="none" stroke="currentColor" stroke-width="2"/>
+                <text font-family="Space Mono, monospace" font-size="15" font-weight="700" letter-spacing="3" fill="currentColor"><textPath href="#stampArc" startOffset="0">IP PROTECTED &#8226; IP PROTECTED &#8226;</textPath></text>
+                <path d="M80 56 l18 7 v13 c0 12 -8 20 -18 24 c-10 -4 -18 -12 -18 -24 v-13 z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M72 80 l6 6 l11 -12" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+                    <svg class="tech2-diagram" viewBox="0 0 300 150" aria-hidden="true">
+                        <g class="layer l3" transform="translate(150,22)"><polygon points="0,0 90,22 0,44 -90,22"/></g>
+                        <g class="layer l2" transform="translate(150,52)"><polygon points="0,0 90,22 0,44 -90,22"/></g>
+                        <g class="layer l1" transform="translate(150,82)"><polygon points="0,0 90,22 0,44 -90,22"/></g>
+                        <g class="dots"><circle class="d3" cx="150.0" cy="28.2" r="2.6"/><circle class="d3" cx="133.8" cy="32.1" r="2.6"/><circle class="d3" cx="117.6" cy="36.1" r="2.6"/><circle class="d3" cx="101.4" cy="40.0" r="2.6"/><circle class="d3" cx="85.2" cy="44.0" r="2.6"/><circle class="d3" cx="166.2" cy="32.1" r="2.6"/><circle class="d3" cx="150.0" cy="36.1" r="2.6"/><circle class="d3" cx="133.8" cy="40.0" r="2.6"/><circle class="d3" cx="117.6" cy="44.0" r="2.6"/><circle class="d3" cx="101.4" cy="48.0" r="2.6"/><circle class="d3" cx="182.4" cy="36.1" r="2.6"/><circle class="d3" cx="166.2" cy="40.0" r="2.6"/><circle class="d3" cx="150.0" cy="44.0" r="2.6"/><circle class="d3" cx="133.8" cy="48.0" r="2.6"/><circle class="d3" cx="117.6" cy="51.9" r="2.6"/><circle class="d3" cx="198.6" cy="40.0" r="2.6"/><circle class="d3" cx="182.4" cy="44.0" r="2.6"/><circle class="d3" cx="166.2" cy="48.0" r="2.6"/><circle class="d3" cx="150.0" cy="51.9" r="2.6"/><circle class="d3" cx="133.8" cy="55.9" r="2.6"/><circle class="d3" cx="214.8" cy="44.0" r="2.6"/><circle class="d3" cx="198.6" cy="48.0" r="2.6"/><circle class="d3" cx="182.4" cy="51.9" r="2.6"/><circle class="d3" cx="166.2" cy="55.9" r="2.6"/><circle class="d3" cx="150.0" cy="59.8" r="2.6"/><circle class="d2" cx="150.0" cy="58.2" r="2.6"/><circle class="d2" cx="133.8" cy="62.1" r="2.6"/><circle class="d2" cx="117.6" cy="66.1" r="2.6"/><circle class="d2" cx="101.4" cy="70.0" r="2.6"/><circle class="d2" cx="85.2" cy="74.0" r="2.6"/><circle class="d2" cx="166.2" cy="62.1" r="2.6"/><circle class="d2" cx="150.0" cy="66.1" r="2.6"/><circle class="d2" cx="133.8" cy="70.0" r="2.6"/><circle class="d2" cx="117.6" cy="74.0" r="2.6"/><circle class="d2" cx="101.4" cy="78.0" r="2.6"/><circle class="d2" cx="182.4" cy="66.1" r="2.6"/><circle class="d2" cx="166.2" cy="70.0" r="2.6"/><circle class="d2" cx="150.0" cy="74.0" r="2.6"/><circle class="d2" cx="133.8" cy="78.0" r="2.6"/><circle class="d2" cx="117.6" cy="81.9" r="2.6"/><circle class="d2" cx="198.6" cy="70.0" r="2.6"/><circle class="d2" cx="182.4" cy="74.0" r="2.6"/><circle class="d2" cx="166.2" cy="78.0" r="2.6"/><circle class="d2" cx="150.0" cy="81.9" r="2.6"/><circle class="d2" cx="133.8" cy="85.9" r="2.6"/><circle class="d2" cx="214.8" cy="74.0" r="2.6"/><circle class="d2" cx="198.6" cy="78.0" r="2.6"/><circle class="d2" cx="182.4" cy="81.9" r="2.6"/><circle class="d2" cx="166.2" cy="85.9" r="2.6"/><circle class="d2" cx="150.0" cy="89.8" r="2.6"/><circle class="d1" cx="150.0" cy="88.2" r="2.6"/><circle class="d1" cx="133.8" cy="92.1" r="2.6"/><circle class="d1" cx="117.6" cy="96.1" r="2.6"/><circle class="d1" cx="101.4" cy="100.0" r="2.6"/><circle class="d1" cx="85.2" cy="104.0" r="2.6"/><circle class="d1" cx="166.2" cy="92.1" r="2.6"/><circle class="d1" cx="150.0" cy="96.1" r="2.6"/><circle class="d1" cx="133.8" cy="100.0" r="2.6"/><circle class="d1" cx="117.6" cy="104.0" r="2.6"/><circle class="d1" cx="101.4" cy="108.0" r="2.6"/><circle class="d1" cx="182.4" cy="96.1" r="2.6"/><circle class="d1" cx="166.2" cy="100.0" r="2.6"/><circle class="d1" cx="150.0" cy="104.0" r="2.6"/><circle class="d1" cx="133.8" cy="108.0" r="2.6"/><circle class="d1" cx="117.6" cy="111.9" r="2.6"/><circle class="d1" cx="198.6" cy="100.0" r="2.6"/><circle class="d1" cx="182.4" cy="104.0" r="2.6"/><circle class="d1" cx="166.2" cy="108.0" r="2.6"/><circle class="d1" cx="150.0" cy="111.9" r="2.6"/><circle class="d1" cx="133.8" cy="115.9" r="2.6"/><circle class="d1" cx="214.8" cy="104.0" r="2.6"/><circle class="d1" cx="198.6" cy="108.0" r="2.6"/><circle class="d1" cx="182.4" cy="111.9" r="2.6"/><circle class="d1" cx="166.2" cy="115.9" r="2.6"/><circle class="d1" cx="150.0" cy="119.8" r="2.6"/></g>
+                        <text x="252" y="48">t3</text><text x="252" y="78">t2</text><text x="252" y="108">t1</text>
+                        <path class="axis" d="M28 128 V24" /><path class="axis-head" d="M24 30 L28 22 L32 30"/>
+                        <text x="12" y="20">time</text>
+                    </svg>
+                </div>
+                <div class="tech2-caps">
+                    <div class="cap">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                        <div><h3>Longitudinal Sampling</h3><p><strong>Time-series analysis:</strong> Collect multiple samples from the exact same spot at different time points. Monitor tumor evolution and treatment response in real-time within the same model.</p></div>
+                    </div>
+                    <div class="cap">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>
+                        <div><h3>Spatial Mapping</h3><p><strong>Area-wide analysis:</strong> Collect a high-density grid of samples from the same area simultaneously. Map molecular heterogeneity across the tissue interface with unprecedented precision.</p></div>
+                    </div>
+                    <div class="cap">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c0 6 10 12 10 18M17 3c0 6-10 12-10 18M8 7h8M8 17h8"/></svg>
+                        <div><h3>High-Integrity Omics</h3><p><strong>Quality first:</strong> Extract pure RNA, proteins, and metabolites suitable for advanced NGS and Mass Spec analysis without mechanical degradation.</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech2-bottom">
+                <div class="tech2-box">
+                    <h3 class="box-title">The "Snapshot" Problem</h3>
+                    <ul>
+                        <li><strong>Blind spots.</strong> Destructive biopsies give one snapshot at the time of sacrifice and miss how biology changes, such as emerging drug resistance.</li>
+                        <li><strong>Quality vs. viability.</strong> Researchers must choose between molecular data and keeping the model alive and intact.</li>
+                        <li><strong>Cost.</strong> Sacrificing models at each time point means large cohorts, more animals and more noise. In space, every sample is scarcer still.</li>
+                    </ul>
+                </div>
+                <div class="tech2-box">
+                    <h3 class="box-title">The PBS Ecosystem</h3>
+                    <ul class="eco">
+                        <li><span>Hardware</span><strong>Pulse Generator.</strong> Reusable instrument with real-time impedance monitoring and adaptive waveform control.</li>
+                        <li><span>Consumables</span><strong>Micro-Electrode Arrays.</strong> Single-use, minimally invasive, with integrated micro-fluidic collection.</li>
+                        <li><span>Software</span><strong>AI-Driven Omics Analysis.</strong> Turns raw molecular yields into actionable biological signatures for NGS and Mass Spec pipelines.</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
+    </div>
+
+    
+<div class="tab-panel" id="earth" role="tabpanel">
+    <section class="container page-top">
+        <h2 class="section-title">Applications on Earth</h2>
+        <p class="section-lead">Our first product is a research-use-only tool for labs that work with living tissue. This is where we start, and where the technology is proven.</p>
+        <div class="grid grid-3">
+            <div class="app-card">
+                <span class="hero-tagline">Preclinical</span>
+                <h3>Oncology R&amp;D</h3>
+                <p>Follow tumor response to therapy over time. Track the emergence of resistance markers in the same PDX model or organoid over weeks.</p>
+            </div>
+            <div class="app-card">
+                <span class="hero-tagline">Drug development</span>
+                <h3>Pharma, Biotech and CROs</h3>
+                <p>Repeated sampling of living models during preclinical studies, with fewer animals per study. A sampling method CROs can offer to their clients.</p>
+            </div>
+            <div class="app-card">
+                <span class="hero-tagline">Biomanufacturing</span>
+                <h3>Organoids and Engineered Tissue</h3>
+                <p>Check the molecular quality of organoids and engineered tissue while they grow, without destroying the product.</p>
+            </div>
+            <div class="app-card">
+                <span class="hero-tagline">Biobanks</span>
+                <h3>Advanced Biobanking</h3>
+                <p>Quality control for tissue repositories. Check the molecular profile of a sample before storage while keeping the sample for later use.</p>
+            </div>
+            <div class="app-card">
+                <span class="hero-tagline">Academia</span>
+                <h3>Academic Core Facilities</h3>
+                <p>A shared instrument serving many research groups at one institution, across cancer biology, tissue engineering and physiology.</p>
+            </div>
+            <div class="app-card">
+                <span class="hero-tagline">Clinical &middot; future</span>
+                <h3>Clinical Diagnostics</h3>
+                <p>Skin and endoscopic sampling after regulatory clearance, directly or with diagnostic partners.</p>
+            </div>
+        </div>
+        <div class="why-space why-earth">
+            <div><h4>Fewer animals</h4><p>One model followed over time replaces many.</p></div>
+            <div><h4>Same model, many time points</h4><p>See response and resistance as they develop.</p></div>
+            <div><h4>Fits existing pipelines</h4><p>Standard sequencing and mass spectrometry readout.</p></div>
+        </div>
+    </section>
+    </div>
+
+    <div class="tab-panel" id="space" role="tabpanel">
+    <section class="space page-top">
+        <div class="container">
+            <h2 class="section-title">Applications in Space</h2>
+            <p class="section-lead">As research and manufacturing move into orbit, biology there needs the same molecular measurements. Every specimen is precious, so sampling the same living tissue repeatedly is a natural fit.</p>
+            <div class="grid grid-4">
+                <div class="app-card">
+                    <span class="hero-tagline">Biomanufacturing</span>
+                    <h3>QA of Tissues Grown in Space</h3>
+                    <p>Microgravity is being explored for growing tissues and organoids. E-biopsy can check the molecular quality of a tissue while it grows, without destroying the product.</p>
+                </div>
+                <div class="app-card">
+                    <span class="hero-tagline">Crew health</span>
+                    <h3>Ongoing Personnel Health Monitoring</h3>
+                    <p>Long missions change the body. Repeated, minimal molecular sampling could let crews and mission doctors follow those changes over the course of a mission.</p>
+                </div>
+                <div class="app-card">
+                    <span class="hero-tagline">On board</span>
+                    <h3>In-Space Diagnostics</h3>
+                    <p>Molecular profiling on site, so decisions do not have to wait for samples to return to Earth.</p>
+                </div>
+                <div class="app-card">
+                    <span class="hero-tagline">Research</span>
+                    <h3>Animal Experiments in Orbit</h3>
+                    <p>Follow the same animal throughout a flight instead of comparing separate groups at the end. More data from each animal, and fewer animals sent to space.</p>
+                </div>
+            </div>
+            <div class="why-space">
+                <div><h4>Small footprint</h4><p>One reusable pulse generator and single-use electrodes.</p></div>
+                <div><h4>Same sample, many times</h4><p>Measure change over time from scarce specimens.</p></div>
+                <div><h4>Less to ship home</h4><p>Profile in orbit instead of returning tissue to Earth.</p></div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <div class="tab-panel" id="contact" role="tabpanel">
+    <section class="container page-top contact-page">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-lead">Tell us what you are working on. We read every message.</p>
+        <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-pair">
+                <label>Title
+                    <input type="text" name="title" id="cf-title" required maxlength="150" placeholder="What is it about?">
+                </label>
+                <label>Your email
+                    <input type="email" name="email" id="cf-email" required placeholder="name@organization.com">
+                </label>
+            </div>
+            <label>Message
+                <textarea name="message" id="cf-message" required rows="4" placeholder="Your message"></textarea>
+            </label>
+            <div class="form-row">
+                <button type="submit" class="cta-button" id="cf-send">Send</button>
+                <span class="contact-direct">or email us directly: <a href="mailto:office@pulsomix.bio">office@pulsomix.bio</a></span>
+                <span class="form-status" id="cf-status" role="status" aria-live="polite"></span>
+            </div>
+        </form>
+    </section>
+    </div>
+
+    </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 Pulsomix Project. All Rights Reserved.</p>
-            <p style="font-size: 0.8rem; margin-top: 1rem; opacity: 0.5;">Based on the Innovation Authority Proposal 2025/08</p>
+            <p>&copy; 2026 Pulsomix. All Rights Reserved.</p>
         </div>
     </footer>
 
     <script>
-        // Smooth scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
+        // Simple tabs: each nav link shows one panel, chosen by the URL hash
+        const tabs = ['home', 'technology', 'earth', 'space', 'contact'];
+        function showTab() {
+            let id = location.hash.slice(1);
+            if (!tabs.includes(id)) id = 'home';
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === id));
+            document.querySelectorAll('.nav-links a').forEach(a => a.classList.toggle('active', a.dataset.tab === id));
+            window.scrollTo(0, 0);
+        }
+        window.addEventListener('hashchange', showTab);
+        showTab();
+
+        // Contact form: sends the message to office@pulsomix.bio through FormSubmit (formsubmit.co).
+        // The first message ever sent triggers a one-time activation email to that address.
+        const OUR_EMAIL = 'office@pulsomix.bio';
+        const form = document.getElementById('contact-form');
+        const statusEl = document.getElementById('cf-status');
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const title = document.getElementById('cf-title').value.trim();
+            const email = document.getElementById('cf-email').value.trim();
+            const text = document.getElementById('cf-message').value.trim();
+            if (!title || !text || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                statusEl.textContent = 'Please fill in the title, a valid email and a message.';
+                statusEl.className = 'form-status error';
+                return;
+            }
+            const subject = 'PULSOMIX WEBFORM FILLED: ' + title;
+            const body = 'CONTACT EMAIL: ' + email + '\n' + text;
+            const btn = document.getElementById('cf-send');
+            btn.disabled = true;
+            statusEl.textContent = 'Sending...';
+            statusEl.className = 'form-status';
+            try {
+                const res = await fetch('https://formsubmit.co/ajax/' + OUR_EMAIL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify({ _subject: subject, _replyto: email, _template: 'basic', _captcha: 'false', message: body })
                 });
-            });
+                const data = await res.json().catch(() => ({}));
+                if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'Send failed');
+                form.reset();
+                statusEl.textContent = 'Thank you! Your message was sent.';
+                statusEl.className = 'form-status ok';
+            } catch (err) {
+                // Fallback: open the visitor's email app with everything filled in
+                window.location.href = 'mailto:' + OUR_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+                statusEl.textContent = 'Opening your email app to send the message...';
+                statusEl.className = 'form-status';
+            } finally {
+                btn.disabled = false;
+            }
         });
 
-        // Header scroll effect
+
+        // Header shadow on scroll
         window.addEventListener('scroll', () => {
             const header = document.querySelector('header');
-            if (window.scrollY > 50) {
-                header.style.padding = '0.75rem 0';
-                header.style.boxShadow = '0 10px 30px -10px rgba(2, 12, 27, 0.7)';
-            } else {
-                header.style.padding = '1.5rem 0';
-                header.style.boxShadow = 'none';
-            }
+            header.style.boxShadow = window.scrollY > 20 ? '0 10px 30px -10px rgba(2, 12, 27, 0.25)' : 'none';
         });
     </script>
 </body>
